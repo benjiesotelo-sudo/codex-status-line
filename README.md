@@ -21,6 +21,14 @@ The exact wording and spacing on your machine may differ. The order of items is 
 - `five-hour-limit`: how much of your rolling 5 hour usage limit is left.
 - `weekly-limit`: how much of your rolling weekly usage limit is left.
 
+`status_line_use_colors = true` is the second setting. In Codex's own wording, it uses
+"theme colors for the model, branch, and other status line details."
+
+Some items hide themselves when there is nothing to show yet, in Codex's own wording:
+the branch is "omitted when unavailable," context is "omitted when unknown," the two
+limits are "omitted when unavailable," and the token count is "omitted when zero." This
+is expected and not a sign that something is broken.
+
 ## Way 1: let Codex do it
 
 Open Codex and paste this prompt:
@@ -59,10 +67,18 @@ Read the diff before you accept it. Restart Codex afterward.
 5. Save the file.
 6. Restart Codex.
 
+## Changing it later inside Codex
+
+Codex 0.164 has a built-in command for this: type `/statusline` inside Codex, use the
+picker to toggle and reorder items, then confirm. Codex saves the choice to the same
+`status_line` setting in `config.toml`. Source: OpenAI's own Codex developer commands
+page, https://learn.chatgpt.com/docs/developer-commands?surface=cli.
+
 ## Changing the order or removing an item
 
-- Reorder: rearrange the strings inside the `status_line = [...]` list.
-- Remove an item: delete its string from the list.
+- Reorder: rearrange the strings inside the `status_line = [...]` list, or use `/statusline`
+  inside Codex (see above).
+- Remove an item: delete its string from the list, or use `/statusline` to toggle it off.
 - Undo everything: restore your backup copy, or delete the two lines you added.
 
 ## Status
