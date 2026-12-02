@@ -1,4 +1,5 @@
-# Paste these two lines under the [tui] section of your ~/.codex/config.toml
+# If your ~/.codex/config.toml already has a [tui] section, paste only the two lines below it under that section.
+# If it has no [tui] section, paste all three lines at the end of the file.
 [tui]
 status_line = ["current-dir", "git-branch", "model-with-reasoning", "context-used", "used-tokens", "five-hour-limit", "weekly-limit"]
 status_line_use_colors = true

@@ -6,7 +6,7 @@ It is a copy paste config change. It is optional and it is not part of your grad
 Example of what the line looks like (typed by hand, not a screenshot):
 
 ```
-~/project (main) gpt-5.1-codex-max/high | context 42% | tokens 18.2k | 5h left 63% | week left 81%
+~/project (main) gpt-5.2-codex medium | context 42% | tokens 18.2k | 5h left 63% | week left 81%
 ```
 
 The exact wording and spacing on your machine may differ. The order of items is what matters.
